@@ -1,2 +1,2 @@
 ;; Generated package description from diff-hl.el  -*- no-byte-compile: t; lexical-binding:t -*-
-(define-package "diff-hl" "1.11.2.0.20261123.8" "Highlight uncommitted changes using VC" '((cl-lib "0.2") (emacs "27.1")) :commit "768b8f16943a85e096930ac0b5982ef681fcef30" :authors '(("Dmitry Gutov" . "dmitry@gutov.dev")) :maintainer '("Dmitry Gutov" . "dmitry@gutov.dev") :keywords '("vc" "diff") :url "https://github.com/dgutov/diff-hl")
+(define-package "diff-hl" "1.11.2.0.20261221.12" "Highlight uncommitted changes using VC" '((cl-lib "0.2") (emacs "27.1")) :commit "d68f24806c45278244eb96f1715aab46ebebc58a" :authors '(("Dmitry Gutov" . "dmitry@gutov.dev")) :maintainer '("Dmitry Gutov" . "dmitry@gutov.dev") :keywords '("vc" "diff") :url "https://github.com/dgutov/diff-hl")

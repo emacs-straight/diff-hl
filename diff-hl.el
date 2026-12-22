@@ -413,6 +413,8 @@ BUFFER defaults to the current buffer."
 
 (defmacro diff-hl-with-diff-switches (body)
   `(progn
+     (defvar vc-git-diff-switches)
+     (defvar vc-hg-diff-switches)
      (defvar vc-svn-diff-switches)
      (defvar vc-fossil-diff-switches)
      (defvar vc-jj-diff-switches)
@@ -551,6 +553,7 @@ BUFFER defaults to the current buffer."
                                       (JJ . "@-")))
 
 (defun diff-hl-head-revision (backend)
+  ;; FIXME: Use `working-revision-symbol'.
   (or (assoc-default backend diff-hl-head-revision-alist)
       ;; It's usually cached already (e.g. for mode-line).
       ;; So this is basically an optimization for rare cases.
